@@ -41,7 +41,6 @@ Install from PyPI::
 
 Usage
 -----
-
 Basic usage::
 
     $ gunicorn [OPTIONS] APP_MODULE
@@ -60,7 +59,6 @@ Contributing
 ------------
 
 See `our complete contributor's guide <CONTRIBUTING.md>`_ for more details.
-
 
 License
 -------
